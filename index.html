@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VICTORIANS - Push Your Limits to Victory</title>
+  <meta id="meta-description" name="description" content="Premium, modern, corporate, and elegant portfolio website of VICTORIANS. Push your limits to victory.">
+  
+  <!-- Favicon placeholder (updated by CMS) -->
+  <link id="favicon-link" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23D4AF37'%3E%3Cpath d='M12 2L2 22h20L12 2zm0 4l6.5 13h-13L12 6z'/%3E%3C/svg%3E">
+  
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="public/manifest.json">
+  
+  <!-- Premium Typography Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Global Stylesheet -->
+  <link rel="stylesheet" href="src/styles/styles.css">
+</head>
+<body>
+  <!-- Elegant background particle container -->
+  <div id="app-background"></div>
+
+  <!-- Main SPA Root -->
+  <div id="app">
+    <div class="initial-loader">
+      <div class="spinner"></div>
+      <p>VICTORIANS</p>
+    </div>
+  </div>
+
+  <!-- Toast Notification Overlay -->
+  <div id="toast-container"></div>
+
+  <!-- SPA Router & Logic Controller loaded in order to support file:// protocol -->
+  <script src="src/context/cms-context.js"></script>
+  <script src="src/components/Toast.js"></script>
+  <script src="src/components/AnimatedBg.js"></script>
+  <script src="src/components/Header.js"></script>
+  <script src="src/components/Footer.js"></script>
+  
+  <script src="src/pages/Home.js"></script>
+  <script src="src/pages/About.js"></script>
+  <script src="src/pages/Team.js"></script>
+  <script src="src/pages/Works.js"></script>
+  <script src="src/pages/Gallery.js"></script>
+  <script src="src/pages/Achievements.js"></script>
+  <script src="src/pages/News.js"></script>
+  <script src="src/pages/Contact.js"></script>
+  <script src="src/pages/Admin.js"></script>
+
+  <script src="src/app.js"></script>
+</body>
+</html>
