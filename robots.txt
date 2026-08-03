@@ -1,0 +1,10 @@
+# robots.txt for VICTORIANS
+User-agent: *
+Allow: /
+
+# Prevent crawlers from scraping the admin dashboard pages
+Disallow: /#/admin
+Disallow: /admin
+Disallow: *?tab=*
+
+Sitemap: /sitemap.xml
